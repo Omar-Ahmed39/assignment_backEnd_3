@@ -1,0 +1,13 @@
+{
+  "name": "omar-ahmed-sun-wed-7-10-assignment3-01001940537",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:dev":"node --watch ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
